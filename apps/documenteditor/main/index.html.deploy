@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>ONLYOFFICE Document Editor</title>
+    <title>Scrivar Office Document Editor</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=IE8"/>
     <meta name="description" content="" />
@@ -89,13 +89,13 @@
 
         .loadmask > .brendpanel {
             min-height: 28px;
-            background: #446995;
+            background: #4F46E5;
             background: var(--sk-background-toolbar-header-word);
             padding: var(--sk-layout-padding-header);
         }
 
         .pdf-form .loadmask > .brendpanel {
-            background: #AA5252;
+            background: #E7564E;
             background: var(--sk-background-toolbar-header-pdf);
         }
 

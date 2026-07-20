@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>ONLYOFFICE Document Editor</title>
+    <title>Scrivar Office Document Editor</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=IE8"/>
     <meta name="description" content="" />
@@ -93,7 +93,7 @@
 
         #blue {
             z-index: 3;
-            background: #55bce6;
+            background: #4F46E5;
             -webkit-animation-name: blue;
             -moz-animation-name: blue;
             -ms-animation-name: blue;
@@ -103,7 +103,7 @@
 
         #red {
             z-index:1;
-            background: #de7a59;
+            background: #F59E0B;
             -webkit-animation-name: red;
             -moz-animation-name: red;
             -ms-animation-name: red;
@@ -113,7 +113,7 @@
 
         #green {
             z-index: 2;
-            background: #a1cb5c;
+            background: #10B981;
             -webkit-animation-name: green;
             -moz-animation-name: green;
             -ms-animation-name: green;
@@ -122,29 +122,29 @@
         }
 
         @-webkit-keyframes red {
-              0%    { top:120px; background: #de7a59; }
+              0%    { top:120px; background: #F59E0B; }
              10%    { top:120px; background: #F2CBBF; }
              14%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:120px; }
              15%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0;}
              20%    { background: #E6E4E4; }
              30%    { background: #D2D2D2; }
              40%    { top:120px; }
-            100%    { top:120px; background: #de7a59; }
+            100%    { top:120px; background: #F59E0B; }
         }
 
         @keyframes red {
-              0%    { top:120px; background: #de7a59; }
+              0%    { top:120px; background: #F59E0B; }
              10%    { top:120px; background: #F2CBBF; }
              14%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:120px; }
              15%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0;}
              20%    { background: #E6E4E4; }
              30%    { background: #D2D2D2; }
              40%    { top:120px; }
-            100%    { top:120px; background: #de7a59; }
+            100%    { top:120px; background: #F59E0B; }
         }
 
         @-webkit-keyframes green {
-              0%    { top:110px; background: #a1cb5c; opacity:1; }
+              0%    { top:110px; background: #10B981; opacity:1; }
              10%    { top:110px; background: #CBE0AC; opacity:1; }
              14%    { background: #f4f4f4; top:110px; background: var(--romb-start-color,#f4f4f4); opacity:1; }
              15%    { background: #f4f4f4; top:0; background: var(--romb-start-color,#f4f4f4); opacity:1; }
@@ -152,11 +152,11 @@
              25%    { background: #EFEFEF; top:0; opacity:1; }
              30%    { background:#E6E4E4; }
              70%    { top:110px; }
-            100%    { top:110px; background: #a1cb5c; }
+            100%    { top:110px; background: #10B981; }
         }
 
         @keyframes green {
-              0%    { top:110px; background: #a1cb5c; opacity:1; }
+              0%    { top:110px; background: #10B981; opacity:1; }
              10%    { top:110px; background: #CBE0AC; opacity:1; }
              14%    { background: #f4f4f4; top:110px; background: var(--romb-start-color,#f4f4f4); opacity:1; }
              15%    { background: #f4f4f4; top:0; background: var(--romb-start-color,#f4f4f4); opacity:1; }
@@ -164,29 +164,29 @@
              25%    { background: #EFEFEF; top:0; opacity:1; }
              30%    { background:#E6E4E4; }
              70%    { top:110px; }
-            100%    { top:110px; background: #a1cb5c; }
+            100%    { top:110px; background: #10B981; }
         }
 
         @-webkit-keyframes blue {
-              0%    { top:100px; background: #55bce6; opacity:1; }
+              0%    { top:100px; background: #4F46E5; opacity:1; }
              10%    { top:100px; background: #BFE8F8; opacity:1; }
              14%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:100px; opacity:1; }
              15%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0; opacity:1; }
              20%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0; opacity:0; }
              25%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0; opacity:0; }
              45%    { background: #EFEFEF; top:0; opacity:0.2; }
-            100%    { top:100px; background: #55bce6; }
+            100%    { top:100px; background: #4F46E5; }
         }
 
         @keyframes blue {
-              0%    { top:100px; background: #55bce6; opacity:1; }
+              0%    { top:100px; background: #4F46E5; opacity:1; }
              10%    { top:100px; background: #BFE8F8; opacity:1; }
              14%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:100px; opacity:1; }
              15%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0; opacity:1; }
              20%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0; opacity:0; }
              25%    { background: #f4f4f4; background: var(--romb-start-color,#f4f4f4); top:0; opacity:0; }
              45%    { background: #EFEFEF; top:0; opacity:0.2; }
-            100%    { top:100px; background: #55bce6; }
+            100%    { top:100px; background: #4F46E5; }
         }
     </style>
 
