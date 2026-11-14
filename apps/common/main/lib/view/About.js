@@ -92,7 +92,7 @@ define([
                     '</tr>',
                     '<tr>',
                         '<td colspan="3" align="center" style="padding-top: 14px;">',
-                        '<label class="asc-about-desc">Based on ONLYOFFICE® Desktop Editors — modified by Scrivar. Licensed under AGPL v3.</label>',
+                        '<label class="asc-about-desc">A modified version of ONLYOFFICE® Desktop Editors, originally developed by Ascensio System SIA.<br>Modified by Scrivar Inc. since July 20, 2026. Licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">GNU AGPL v3</a>.</label>',
                         '</td>',
                     '</tr>',
                     '<tr>',
